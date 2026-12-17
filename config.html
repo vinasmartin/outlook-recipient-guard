@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Configurar Recipient Guard</title>
+<script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+<link rel="stylesheet" href="./style.css"></head>
+<body><main><h1>Recipient Guard</h1><p>Configuración privada del buzón. No se publica en GitHub ni se envía a servidores propios.</p>
+<label for="monitored">Destinatarios supervisados (uno por línea)</label><textarea id="monitored" spellcheck="false" rows="9" autocomplete="off"></textarea>
+<label for="required">Responsable requerido</label><input type="email" id="required" spellcheck="false" autocomplete="off">
+<div><button id="save" disabled>Guardar en mi buzón</button> <button id="reload" disabled>Recargar</button></div>
+<p id="status" role="status" aria-live="polite">Iniciando Office...</p>
+<p class="note">Si guardas cambios, cierra el mensaje y vuelve a abrirlo antes de probar el envío, para forzar una nueva carga de roamingSettings. No utilices este almacén para secretos, contraseñas ni tokens.</p>
+</main><script src="./config.js"></script></body></html>
